@@ -1,39 +1,7 @@
-# Données de travail et résultats
-/data/
-/results/
-/MANIFEST.sha256
-.calcul-*/
-*.csv
-*.json
-*.parquet
-*.geojson
-*.html
-*.zip
-*.pdf
-*.png
-*.log
-
-# R et Python
-.Rproj.user/
-.Rhistory
-.RData
-.Ruserdata
-Rplots.pdf
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-
-# Configuration locale
-.env
-.env.*
-*.key
-*.pem
-*.p12
-*.crt
-credentials*
-*.token
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
+# Seuls les scripts et le guide sont suivis.
+/*
+!/.gitignore
+!/README.md
+!/01_extraction.py
+!/02_nettoyage.R
+!/03_analyse.R
