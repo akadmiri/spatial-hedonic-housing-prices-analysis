@@ -1,0 +1,7 @@
+# Uniquement pour les modes de collecte optionnels
+beautifulsoup4>=4.12,<5
+playwright>=1.55,<2
+lxml>=5,<7
+numpy>=1.26,<3
+pyarrow>=16
+shapely>=2,<3

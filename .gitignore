@@ -1,0 +1,39 @@
+# Données de travail et résultats
+/data/
+/results/
+/MANIFEST.sha256
+.calcul-*/
+*.csv
+*.json
+*.parquet
+*.geojson
+*.html
+*.zip
+*.pdf
+*.png
+*.log
+
+# R et Python
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+Rplots.pdf
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Configuration locale
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.crt
+credentials*
+*.token
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
